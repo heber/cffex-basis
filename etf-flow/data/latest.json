@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:06:59+08:00",
+  "generated_at": "2026-12-10T19:08:00+08:00",
   "as_of": "2026-12-08",
   "publish_from": "2026-01-01",
   "unit": "亿元",
@@ -57,7 +57,7 @@
     }
   ],
   "coverage": {
-    "universe": 185,
+    "universe": 186,
     "priced_on_as_of": 163,
     "with_flow_on_as_of": 163,
     "with_premium_on_as_of": 163,
@@ -174,9 +174,14 @@
         "code": "502048",
         "name": "易方达上证50指数(LOF)A",
         "category": "sse50"
+      },
+      {
+        "code": "560430",
+        "name": "中银证券中证A500ETF",
+        "category": "a500"
       }
     ],
-    "missing_share_print_count": 22,
+    "missing_share_print_count": 23,
     "includes_enhanced": true,
     "split_rule": "净值单日变动达到 15%，或变动达到 8% 且份额×净值基本不变时，按折算把前日份额换到当日净值上再算申赎；否则直接用份额差。"
   },
