@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:11:14+08:00",
+  "generated_at": "2027-01-01T16:11:04+08:00",
   "as_of": "2026-12-31",
   "methodology": {
     "virtual_main": "单一连续序列：每个交易日得分=持仓量+成交量最高的合约。领先换手则换月拼接，不另设交易所主力。价格分位用这条序列，不把主力改叫现货。",
@@ -70,7 +70,7 @@
       "price_pct": 5,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.2042,
         0.2553,
@@ -323,7 +323,7 @@
       "price_pct": 53,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0103,
         -0.1244,
@@ -576,7 +576,7 @@
       "price_pct": 43,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0984,
         0.2034,
@@ -829,7 +829,7 @@
       "price_pct": 1,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0079,
         0.0088,
@@ -1082,7 +1082,7 @@
       "price_pct": 1,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0074,
         0.0053,
@@ -1335,7 +1335,7 @@
       "price_pct": 69,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.1878,
         0.1059,
@@ -1588,7 +1588,7 @@
       "price_pct": 77,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0767,
         0.0982,
@@ -1841,7 +1841,7 @@
       "price_pct": 63,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0064,
         0.0717,
@@ -2094,7 +2094,7 @@
       "price_pct": 76,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.0074,
         -0.0042,
@@ -2347,7 +2347,7 @@
       "price_pct": 7,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0534,
         -0.0069,
@@ -2600,7 +2600,7 @@
       "price_pct": 89,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0088,
         0.0123,
@@ -2853,7 +2853,7 @@
       "price_pct": 1,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0124,
         0.0137,
@@ -3106,7 +3106,7 @@
       "price_pct": 75,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0184,
         0.0115,
@@ -3359,7 +3359,7 @@
       "price_pct": 1,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.0115,
         -0.0165,
@@ -3612,7 +3612,7 @@
       "price_pct": 43,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.0169,
         -0.0083,
@@ -3865,7 +3865,7 @@
       "price_pct": 59,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.0142,
         -0.0024,
@@ -4117,7 +4117,7 @@
       "price_pct": 86,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.066,
         -0.0401,
@@ -4371,7 +4371,7 @@
       "price_pct": 94,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.0465,
         -0.0607,
@@ -4624,7 +4624,7 @@
       "price_pct": 91,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0573,
         -0.011,
@@ -4877,7 +4877,7 @@
       "price_pct": 96,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.0096,
         0.0031,
@@ -5130,7 +5130,7 @@
       "price_pct": 98,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.0075,
         0.0267,
@@ -5383,7 +5383,7 @@
       "price_pct": 12,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.3315,
         0.229,
@@ -5636,7 +5636,7 @@
       "price_pct": 13,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.0403,
         0.0564,
@@ -5889,7 +5889,7 @@
       "price_pct": 33,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.1784,
         0.1728,
@@ -6142,7 +6142,7 @@
       "price_pct": 96,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.1179,
         -0.0254,
@@ -6395,7 +6395,7 @@
       "price_pct": 99,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.0141,
         -0.0152,
@@ -6648,7 +6648,7 @@
       "price_pct": 32,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.1198,
         -0.1,
@@ -6901,7 +6901,7 @@
       "price_pct": 99,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.0095,
         -0.0051,
@@ -7154,7 +7154,7 @@
       "price_pct": 0,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.0226,
         -0.0606,
@@ -7407,7 +7407,7 @@
       "price_pct": 0,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0041,
         0.0502,
@@ -7660,7 +7660,7 @@
       "price_pct": 39,
       "price_n": 724,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.026,
         -0.0245,
@@ -7913,7 +7913,7 @@
       "price_pct": 2,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0443,
         0.0264,
@@ -8166,7 +8166,7 @@
       "price_pct": 0,
       "price_n": 723,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         0.0785,
         0.0332,
@@ -8419,7 +8419,7 @@
       "price_pct": 43,
       "price_n": 726,
       "history_start": "2023-07-21",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.1197,
         -0.1297,
@@ -8672,7 +8672,7 @@
       "price_pct": 3,
       "price_n": 726,
       "history_start": "2023-01-03",
-      "history_end": "2026-12-30",
+      "history_end": "2026-12-31",
       "spark": [
         -0.077,
         -0.0219,
